@@ -59,6 +59,7 @@
         }
         .content{
             width:603px;
+            max-width:100%;
             min-height:780px;
             background-color: black;
             color:white;
@@ -78,6 +79,7 @@
         @media screen and (min-width: 400px) {
             img {
                 padding-bottom: 0;
+                max-width:100%;
             }
         }
 
