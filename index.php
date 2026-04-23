@@ -118,14 +118,14 @@
                         <p>It took a decade to write that sentence. <span style="padding-left:11px">Was it worth it?</span><span style="padding-left:11px"> Yes.</span></p>
                         <p class="title">Truest Truth.</p>
                         <p><span class="bold">The Road to Bliss</span> started out as a Y2K conspiracy theory story. </p>
-                        <p>Seventy yellow pads and a million words later, climate chaos brews in the 2020's. Stock markets plummet. Stock markets soar. Politicians hike backwards. Social media derangement syndrome spirals into the Dark Age of Misinformation. </p>
-                        <p>Many muses helped those yellow pads along. Ideas dawned or came out of the blue. Apt fodder leapt off the screens and pages of the media I consumed. Ideas blossomed while I gardened or fell out of the sky when I showered. Daily slumbers calmed my brain to knit this tale together. </p>
+                        <p>Seventy yellow pads and a million words later, climate chaos brews in the 2020's. Stock markets plummet or soar. Politicians hike backwards. Social media derangement syndrome spirals into the Dark Age of Misinformation. </p>
+                        <p>Many muses helped those yellow pads along. Ideas dawned or came out of the blue. Apt fodder leapt off news pages and video screens. Ideas blossomed while I gardened or fell out of the sky when I showered. Daily slumbers calmed my brain to knit this tale together. </p>
                         <p>When odd things aligned, or fell into place, "No coincidences," became my catch phrase. Many creatives experience these moments that 'click', often called flow states. </p>
                         <p>This project opened worlds of deeper discussion with loved ones, new friends, and writing comrades, or curmudgeons. It is an interesting hobby to study the past and turn challenging times into the best of trivial pursuits. </p>
                         <p><span class="bold">Jon Knowles</span>, the protagonist of this story, abides by the <span class="bold emphasis">Universal Golden Rule:
                                 "Do unto others, as if to oneself &mdash; because what goes around, will come around."</span> </p>
                         <p>With these stories on <span class="bold">The Road to Bliss</span>, we look at the world spun in another direction. </p>
-                        <p class="indent ppack">As The Road to Bliss series works through development, Jon Knowles will post his <span class="bold">Hindsights from 2120 CE</span> via social media to <span class="emphasis">band width</span> the early climate and quantum fiction writers from the 2020’s, vortext with search engines, and connect our fictional 2020/2120 Möbius loops.</p>
+                        <p class="indent ppack">As The Road to Bliss series works through development, Jon Knowles will post his <span class="bold">Hindsights from 2120 CE</span> via social media to <span class="emphasis">band with</span> the early climate and quantum fiction writers from the 2020’s, vor-text with search engines, and connect our fictional 2020/2120 Möbius loops.</p>
                         <p class="footer">Aim higher. There is so much of the Universe we have yet to understand, let alone to comprehend, and learn from.</p>
                     </div>
                 </div>
@@ -145,7 +145,7 @@
                         QUID is also connected to the Doomsday Clock forecasting the Sixth Mass Extinction event due to escalating climate chaos.</p>
                         <p><span class="bold">Penny Jayapal</span>, their boss at the WikiMedia Foundation. </p>
                         <p><span class="bold">Luke Howard</span>, their immediate handler, and representative from WikiLeaks 2120.<br/>
-                            Luke is ready, willing, and able to upload secrets of the <br/> Great Unknown to TheCloud server. </p>
+                            Luke is ready, willing, and able to upload secrets of the <br/> Great Unknowns to TheCloud server. </p>
                         <p>Except that <span class="bold">Envoys</span> from The Council of Nations, <br /> The World Banx, and especially The Holy REITs <BR />
                         (or the Real Estate Investment Trusts managed by several revered organizations) sternly object. </p>
                         <p>Any news about 5D antics able to <span class="bold">"vortext"</span> into the contrails<br/> of 4D space time,
@@ -169,7 +169,7 @@
                     <div class="content">
                         <p><span class="title">2. Faith in Faith</span>  <span style="font-size:0.9em">New Stakes for Old Beliefs</span></p>
                         <p></p>
-                        <p>Let's introduce some real clouds, <span class="bold">Cirrus</span>, <span class="bold">Pileus,</span>, and <span class="bold">Virga</span>. </p>
+                        <p>Let's introduce some real clouds, <span class="bold">Cirrus</span>, <span class="bold">Pileus,</span> and <span class="bold">Virga</span>. </p>
                         <p class="indent">	In 2120, they watch over Earth, Jon, and the electrostatic mechanics 'inspiring' QUID, Wikimedia's brain trust. Because chances are, if the Earth floods, fries, and dries, all Clouds could thin down to nothing. And if 12 billion people lose faith in faith, nuclear mushroom clouds could make the Clouds itch. </p>
                         <p class="indent bold pspace">The Clouds are in a lose-lose situation, </p>
                         <p class="indent">	Except that they have keen insight when it comes to all things 4D and 5D.</p>
@@ -206,7 +206,7 @@
                         <p class="indent ppack">The game modeling illustrates how greed, wrath, gluttony, sloth, envy, and the other sins lead to climate chaos. CodeX3's tactic is simple: Change the system of currency, spin the world in the opposite direction, and roll back the clock on an apocalyptic Sixth Mass Extinction Event.</p>
                         <p class="pspace bold">After all, it is only a simulation. </p>
                         <p>In 2120, Luke monitors Jon's work while sequestered above the old Cloud Club in the belfry of the Chrysler Building. He continues his progress to roll back the Doomsday Clock. </p>
-                        <p class="indent ppack">Meanwhile, Envoys from the Council of Nations, the World Banx, and especially the Holy REIT keep watch on Wiki back at Rock Center. They scrutinize every move by, QUID, and a 2020 B-Team that includes Penny, Jake, and Hope. </p>
+                        <p class="indent ppack">Meanwhile, Envoys from the Council of Nations, the World Banx, and especially the Holy REIT keep watch on Wiki back at Rock Center. They scrutinize every move by QUID, and a 2020 B-Team that includes Penny, Jake, and Hope. </p>
                         <p class="indent ppack">While Jon writes his own 2020 "what if" fiction with Luke as his sounding board, Jake and Hope use real history for the same Theta values paradigm. It becomes a double blind &mdash; double slit quantum experiment as each tries to better the score against the Doomsday Extinction Clock.</p>
                         <p class="indent ppack">While the Doomsday Clock may say one thing, 12 billion followers of the Powerful Few would say something else if any of these "heretical" re-rightings upload to world's cloud servers. Not only would they spin 2020 in the opposite direction, but they would also virtually STOP everything in 2120.</p>
                         <p>Meanwhile, the real Clouds, Cirrus, Pileus, and Virga are bracing for the Crash. </p>
@@ -301,7 +301,7 @@
                         <p></p>
                         <p>Some things are complicated and chaotic.</p>
                         <p  class="ppack">Others are merely complex and layered.</p>
-                        <p>Pearlescence will further explore thinking outside the 3D Box and the 21st century status quo, using fictional Ai to question and challenge the component layers driving human sentience. </p>
+                        <p>Pearlescence will further explore thinking outside the 3D Box and the 21st century status quo, using fictional AI to question and challenge the component layers driving human sentience. </p>
                         <p class="emphasis bold">What you read is fundamental to what you think. <br/>
                         What you think, informs what you believe.<br/>
                         What you believe, fuels where you go.</p>
