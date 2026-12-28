@@ -285,8 +285,6 @@
                         <p class="footer pspace">and his musing,</p>
                         <p class="footer ppack">is actually a 5D in 4D thing.</p>
 
-
-
                     </div>
                 </div>
             </div>
@@ -327,7 +325,33 @@
                         <p class="ppack">stories that focus on the Climate + History, and Quantum Science. </p>
                         <p class="indent">Parallel efforts might include other Social Systems + HQ Fiction, like Money, M+HQ, or Politics, P+HQ, </p>
                         <p class="indent ppack">or religion, the media, military, the corporation, education, science, and/or the arts in how they shaped human nature over the centuries. </p>
-                        <p class="indent">	Where will our next heroes and heroines battle obstruction to survive in a new world that copes with 5D possibilities? </p>
+                        <p class="indent indent">	Where will our next heroes and heroines battle obstruction to survive in a new world that copes with 5D possibilities? </p>
+
+                        <p class="indent ppack">Introduce an eighth allegorical / thematic conflict model that should precede</p>
+                        <p class="indent ppack">Character v Self,</p>
+                        <p class="indent ppack">Character v Character,</p>
+                        <p class="indent ppack">Character v Society,</p>
+                        <p class="indent ppack">Character v Nature,</p>
+                        <p class="indent ppack">Character v Technology,</p>
+                        <p class="indent ppack">Character v the Supernatural,</p>
+                        <p class="indent ppack">and Character v Fate –</p>
+                        <p class="indent ppack">and that is:</p>
+                        <p class="indent ppack">Character v Multi-dimensional Math</p>
+                        <p class="indent ppack">[a hybrid of Man v Himself + the natural Universe]aka ‘Klein bottle Kinetics’</p>
+
+                        <p class="indent ppack">where the observation of causality and retrocausality over 4D time through 5th- and 6th-dimensional GEM, gravitoelectromagnetic conveys inspiration, aspiration, and reflexivity –</p>
+
+                        <p class="indent ppack">as a tool to explore new conundrums in the realm of  Humanity + AI + Math/Science where the “All-Knowing Everywhere’ [vector-mapped on a clear Klein Bottle manifold]</p>
+
+                        <p class="ppack">used not as a ‘religious’ weapon of division and subjugation, clouded behind the archaic mysteries of myth and the ‘Great Unknowns.’</p>
+
+                        <p class="indent ppack">but as a transparent account for both foresight and hindsight, as the math and science for what goes around comes around, for causes and consequences past, present, and future.</p>
+
+                        <p class="indent ppack">This eighth ‘vehicle’ provides the mechanics for new ‘Scientific Fiction’ [versus ‘Science Fiction’ that perpetuates the same Greek, Roman, and pre-historical patriarchal tropes] that will lead to revelations for ways to spin the metaphorical world in the opposite direction, off the road to climate chaos, collapse, and the Sixth Mass Extinction, and toward the way it was always intended toward enlightenment, miracles and bliss.</p>
+
+
+
+
                         <p class="indent">	Flip the page on doom and destruction, zombies, vampires, demons, and gods, toward the realm of positive conflict that battles against the unwilling, the unknowing, and the keepers of ancient beliefs who call themselves The Chosen. </p>
                         <p class="indent">	These will be worlds where truth in science leads to faith in all the mathematical calculations the Universe has yet to reveal.</p>
                         <p class="pspace">"Nothing does not exist." But all the things we have yet to discover, do. </p>
