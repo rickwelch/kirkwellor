@@ -389,21 +389,18 @@
                 <p class="">Shorter yet: From the immutable to the ineffable.   And back.</p>
                 <p class="">They say a Funny thing Happened on the Way to the Forum…</p>
                 <p class="">We did not expect this Mobius Loop, let alone the 4D Klein Bottle.</p>
-                <p class="bold">Here is the syllabus:</p>
-                <p class="ppack bold">2026</p>
+                <p class="bold">Here is the syllabus: 2026</p>
                 <ul>
-                    <li >Myth: <a href="https://shop.thegreatcourses.com/classical-mythology">one</a>, to hear about faith in folklore, or the beliefs behind made-up thinking</li>
-                    <li>Best of 2025: <a href="https://www.google.com/search?client=firefox-b-1-d&q=tomas+tonguz+best+books+of+2025"> two</a></li>
-                    <li>Complexity Science: <a href="https://a.co/d/02rYs7aT">three</a>, to learn about the science of emerging science, or the thinking behind scientific thinking</li>
-                    <li>Zero, the first of 10: <a href="https://www.youtube.com/watch?v=emlcwyvnsg0">four</a></li>
-                    <li>Zero through Seven: <a href="https://www.youtube.com/watch?v=-gPFxMHWV8w">five</a></li>
-                    <li>Math: <a href="https://amzn.eu/d/016XOig6">six</a>, to comprehend the math behind the universe, and the abstract math behind the thinking of thinking</li>
+                    <li><a href="https://shop.thegreatcourses.com/classical-mythology">Greek and Roman mythology</a>,  from The Great Courses, to learn about faith in folklore</li>
+                    <li><a href="https://a.co/d/02rYs7aT">Complexity Science</a>, by David C. Krakauer, to learn about the foundations of emerging science</li>
+                    <li><a href="https://www.youtube.com/watch?v=emlcwyvnsg0">Imagining 0-10 dimensions</a>, videos to think outside the <a href="https://www.youtube.com/watch?v=-gPFxMHWV8w">3D box</a></li>
+                    <li>and <a href="https://amzn.eu/d/016XOig6">Math without Numbers</a>, by Milo Beckman, to comprehend the math behind the universe</li>
                 </ul>
                 <p class="bold">Our next random trio for 2027:</p>
                 <ul>
-                    <li>Living in Myth ... Living with Beliefs?   … via historian Mary Beard.</li>
-                    <li>World Religions ... The Practice of Faith?  …  all of them.</li>
-                    <li>Programming the Universe  ... The Nature of  Hope?  Happiness?  Bliss?</li>
+                    <li>Mary Beard’s <a href="https://a.co/d/02rYs7aT">Confronting the Classics</a> ... about Living with Beliefs?</li>
+                    <li><a href="https://shop.thegreatcourses.com/cultural-literacy-for-religion-everything-the-well-educated-person-should-know">A survey of World Religions</a> ... from The Great Courses to observe the Practice of Faith?  …  all of them.</li>
+                    <li>And <a href="https://a.co/d/05ZvTRUs">Programming the Universe</a>, by Seth Lloyd to perhaps define the abstract Nature of  Hope?  Happiness?  Bliss?</li>
                 </ul>
             </div>
         </div>
