@@ -370,10 +370,11 @@
     <div class="row">
         <div class="col-lg-6">
             <img class="displayimage" src='/img/11WellorLeft.png' alt=''>
+            <br/><img class="displayimage" src='/img/11WellorRight.png' alt=''>
         </div>
         <div class="col-lg-6">
             <div class="content">
-                <img class="displayimage" src='/img/11WellorRight.png' alt=''>
+
                 <p class="title">The KIRK WELLOR Reports: Hindsights from the Future</p>
                 <p class="indent">The Opposite of a Torment Nexus. Fathom the highest ideals, instead of our worst fears.</p>
                 <p class="indent">When it comes to AI, what goes around comes around, so tend the garden accordingly.</p>
