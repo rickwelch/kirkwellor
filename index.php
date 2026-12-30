@@ -369,15 +369,18 @@
 
     <div class="row">
         <div class="col-lg-6">
+            <img class="displayimage" src='/img/11Header.png' alt=''>
+            <div style="background-color: black; color:white;padding:10px 40px 10px 20px;">
+            <p class="title">The KIRK WELLOR Reports: Hindsights from the Future</p>
+            <p class="indent">The Opposite of a Torment Nexus. Fathom the highest ideals, instead of our worst fears.</p>
+            <p class="indent">When it comes to AI, what goes around comes around, so tend the garden accordingly.</p>
+            </div>
             <img class="displayimage" src='/img/11WellorLeft.png' alt=''>
-            <br/><img class="displayimage" src='/img/11WellorRight.png' alt=''>
+
         </div>
         <div class="col-lg-6">
             <div class="content">
 
-                <p class="title">The KIRK WELLOR Reports: Hindsights from the Future</p>
-                <p class="indent">The Opposite of a Torment Nexus. Fathom the highest ideals, instead of our worst fears.</p>
-                <p class="indent">When it comes to AI, what goes around comes around, so tend the garden accordingly.</p>
 
                 <p class=""><span class="bold">In 2026</span>
                     , two of us went on a grand adventure to think about thinking.</p>
